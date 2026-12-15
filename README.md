@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Taliafero! 👋
 
-<!--
-**taliafero/taliafero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🐍 Aspiring Python Developer
 
-Here are some ideas to get you started:
+I'm learning Python and developing my
+problem-solving and software development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm learning
+- Python programming
+- Object-Oriented Programming
+- Problem Solving
+- Software Development
+
+## My Goals
+- Build real-world applications
+- Learn web development
+- Become a professional Python developer
+
+## Current Projects
+- My Python Journey
